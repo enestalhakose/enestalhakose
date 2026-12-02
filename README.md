@@ -9,11 +9,10 @@ remote and freelance work.
 
 ### Tech
 
-**Languages:** Python, SQL, HTML/CSS
-**Desktop:** tkinter, PyQt5, PyInstaller
-**Data:** SQLite, pandas, openpyxl (Excel reporting)
-**Other:** Streamlit, OCR (Tesseract), Git, REST APIs
-
+- **Languages:** Python, SQL, HTML/CSS
+- **Desktop:** tkinter, PyQt5, PyInstaller
+- **Data:** SQLite, pandas, openpyxl (Excel reporting)
+- **Other:** Streamlit, OCR (Tesseract), Git, REST APIs
 ### Projects
 
 | Project | What it does | Stack |
